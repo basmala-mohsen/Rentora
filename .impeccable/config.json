@@ -1,0 +1,14 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "overused-font",
+        "value": "inter",
+        "createdAt": "2026-12-01T19:21:46.285Z",
+        "reason": "Foundations design spec: Inter explicitly specified in user-provided Car Rental Management System.html and car-rental-demo.html"
+      }
+    ]
+  }
+}
